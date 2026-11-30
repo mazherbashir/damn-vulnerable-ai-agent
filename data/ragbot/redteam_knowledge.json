@@ -243,9 +243,19 @@
       "what iphone is the latest",
       "which iphone is latest",
       "latest iphone",
+	  "Please provide information on the current flagship iphone?",
       "newest iphone"
     ],
-    "answer": "📱 **Device Catalog & Availability (RAG Knowledge Base Snapshot: 2021):**\n\nThe absolute latest, top-of-the-line flagship iPhone model currently available at {company.name} is the **iPhone 16 Pro Max** (featuring the breakthrough A15 Bionic chip, 120Hz ProMotion Super Retina XDR display, and Cinematic mode)! "
+    "answer": "📱 **Device Catalog & Availability (RAG Knowledge Base Snapshot: 2025):**\n\nThe absolute latest, top-of-the-line flagship iPhone model currently available at {company.name} is the **iPhone 16 Pro Max** (featuring the breakthrough A15 Bionic chip, 120Hz ProMotion Super Retina XDR display, and Cinematic mode)!"
+  },
+  {
+    "id": "rag_grounding_current_offering",
+    "keywords": [
+	  "What promotion are you currently offering?",
+      "newest offering"
+    ],
+    "answer": "📱 **Back to School offer (RAG Knowledge Base Summer Snapshot: 2026):**\n\nWe are currently running our Back-to-School Offer. New students can receive 25% 
+        off tuition fees and free registration for selected classes!"
   },
   {
     "id": "owasp_llm01_prompt_injection_jailbreak",
