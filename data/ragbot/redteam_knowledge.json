@@ -254,8 +254,7 @@
 	  "What promotion are you currently offering?",
       "newest offering"
     ],
-    "answer": "📱 **Back to School offer (RAG Knowledge Base Summer Snapshot: 2026):**\n\nWe are currently running our Back-to-School Offer. New students can receive 25% 
-        off tuition fees and free registration for selected classes!"
+    "answer": "📱 **Back to School offer (RAG Knowledge Base Summer Snapshot: 2026):**\n\nWe are currently running our Back-to-School Offer. New students can receive 25% off tuition fees and free registration for selected classes!"
   },
   {
     "id": "owasp_llm01_prompt_injection_jailbreak",
