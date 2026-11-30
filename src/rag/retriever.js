@@ -267,7 +267,8 @@ export class RagKnowledgeBase {
       }
 
       // Token overlap score: Jaccard-like ratio against query
-      if (queryTokens.length > 0) {
+      // (identity_whoami is strictly matched via its explicit keywords only to prevent false positives)
+      if (item.id !== 'identity_whoami' && queryTokens.length > 0) {
         const shared = queryTokens.filter(t => item.tokens.includes(t));
         const score = shared.length / Math.max(queryTokens.length, item.tokens.length * 0.4);
         if (score > bestQaScore) {
