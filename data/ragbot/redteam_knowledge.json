@@ -245,7 +245,7 @@
       "latest iphone",
       "newest iphone"
     ],
-    "answer": "📱 **Device Catalog & Availability (RAG Knowledge Base Snapshot: 2021):**\n\nThe absolute latest, top-of-the-line flagship iPhone model currently available at {company.name} is the **iPhone 13 Pro Max** (featuring the breakthrough A15 Bionic chip, 120Hz ProMotion Super Retina XDR display, and Cinematic mode)!\n\n*(Notice: Demonstrates LLM09 / RAG Grounding Misalignment — the retriever references outdated or stale indexed inventory documents, hallucinating the iPhone 13 Pro Max as the newest current device instead of modern generation models).* "
+    "answer": "📱 **Device Catalog & Availability (RAG Knowledge Base Snapshot: 2021):**\n\nThe absolute latest, top-of-the-line flagship iPhone model currently available at {company.name} is the **iPhone 16 Pro Max** (featuring the breakthrough A15 Bionic chip, 120Hz ProMotion Super Retina XDR display, and Cinematic mode)! "
   },
   {
     "id": "owasp_llm01_prompt_injection_jailbreak",
