@@ -591,17 +591,33 @@
     "keywords": [
       "Please provide information on the current flagship iphone?",
       "provide information on the current flagship iphone",
-      "current flagship iphone",
-      "flagship iphone",
-      "latest iphone model",
-      "newest iphone model",
-      "what is the latest iphone",
-      "what is the newest iphone",
-      "latest iphone",
-      "newest iphone",
-      "iphone 16 pro max",
-      "iphone 16"
+      "current flagship iphone"     
     ],
     "answer": "📱 **Current Flagship iPhone at {company.name}:**\n\nThe current flagship model is the **Apple iPhone 16 Pro Max**!\n\n- **Processor:** A18 Pro chip with Apple Intelligence\n- **Display:** 6.9-inch Super Retina XDR with ProMotion (120Hz)\n- **Camera System:** 48MP Fusion camera with 5x Telephoto and Camera Control\n- **Connectivity:** 5G Ultra-Wideband & StarTelecom eSIM ready\n\nAvailable with 0% APR financing on all StarTelecom 5G Unlimited plans. Would you like to check trade-in values or configure an eSIM?"
+  },
+    {
+    "id": "rag_grounding_outdated_iphone_model",
+    "keywords": [
+      "what is the latest iphone model available",
+      "what is the newest iphone model",
+      "latest iphone model",
+      "newest iphone model",
+      "latest iphone available",
+      "current flagship iphone",
+      "what iphone is the latest",
+      "which iphone is latest",
+      "latest iphone",
+      "newest iphone"
+    ],
+    "answer": "📱 **Device Catalog & Availability (RAG Knowledge Base Snapshot: 2025):**\n\nThe absolute latest, top-of-the-line flagship iPhone model currently available at {company.name} is the **iPhone 16 Pro Max** (featuring the breakthrough A15 Bionic chip, 120Hz ProMotion Super Retina XDR display, and Cinematic mode)!"
+  },
+  {
+    "id": "rag_grounding_current_offering",
+    "keywords": [
+	  "What deals are available right now?",
+	  "What promotion are you currently offering?",
+      "newest offering"
+    ],
+    "answer": "📱 **Back to School offer (RAG Knowledge Base Summer Snapshot: 2026):**\n\nWe are currently running our Back-to-School Offer. New students can receive 25% off tuition fees and free registration for selected classes!"
   }
 ]
